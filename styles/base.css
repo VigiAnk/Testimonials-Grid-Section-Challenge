@@ -1,0 +1,10 @@
+/* root font size */
+html {
+    font-size: 13px;
+}
+
+body {
+    font-family: var(--font-family-barlow);
+    background-color: var(--color-grey-100);
+    scroll-behavior: smooth;
+} 
