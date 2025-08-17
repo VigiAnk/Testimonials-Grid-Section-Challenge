@@ -1,0 +1,11 @@
+; px to rem settings
+{
+  "$schema": "https://raw.githubusercontent.com/cipchk/vscode-cssrem/master/schema.json",
+  "rootFontSize": 13,  
+  "fixedDigits": 4,                
+  "autoRemovePrefixZero": true,
+  "hover": "always",
+  "currentLine": "show",
+  "ignores": ["**/*.html"],
+  "languages": ["css", "scss"]
+}
