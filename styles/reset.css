@@ -25,6 +25,7 @@ video,
 canvas,
 svg {
     display: block;
+    border-radius: 50%;
     max-width: 100%;
 }
 

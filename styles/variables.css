@@ -16,6 +16,10 @@
     --gap-32: 2.4615rem;
     --gap-24: 1.8462rem;
     --gap-16: 1.2308rem;
+    --gap-4: .3077rem;
+
+    /* Border Radius */
+    --card-border-radius: .6154rem;
   
     /* Typography Presets */
     --font-family-barlow: "Barlow Semi Condensed", sans-serif;
