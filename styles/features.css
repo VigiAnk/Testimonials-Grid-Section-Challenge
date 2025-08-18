@@ -1,0 +1,145 @@
+.fiveCards {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    grid-template-rows: repeat(2, auto);
+    grid-template-areas:
+        "Daniel   Daniel  Jonathan  Kira"
+        "Jeanette Patrick  Patrick  Kira"
+    ;
+    gap: var(--gap-32);
+    background-color: var(--color-grey-100);
+    color: var(--color-white);
+    max-width: 100rem;
+    max-height: 52rem;
+
+    & .card {
+        display: flex;
+        flex-direction: column;
+        gap: var(--gap-16);
+        padding: var(--gap-32);
+        border-radius: var(--card-border-radius);
+        text-align: justify;
+        text-justify: inter-word;
+
+        & h1.top {
+            display: flex;
+            gap: var(--gap-16);
+
+            & .title {
+                display: flex;
+                flex-direction: column;
+                gap: var(--gap-4);
+                margin: auto 0;
+            }
+        }
+
+        & .mid {
+            overflow-wrap: break-word;
+        }
+    }
+
+    & .Daniel {
+        grid-area: Daniel;
+        background-image: url(../images/bg-pattern-quotation.svg);
+        background-repeat: no-repeat;
+        background-color: var(--color-purple-500);
+        background-position: 85% 0;
+
+        & .footer {
+            color: var(--color-purple-50);
+        }
+    }
+
+    & .Jonathan {
+        grid-area: Jonathan;
+        background-color: var(--color-grey-500);
+
+        & .footer {
+            color: var(--color-grey-100);
+        }
+    }
+
+    & .Jeanette {
+        grid-area: Jeanette;
+        background-color: var(--color-white);
+        color: var(--color-grey-400);
+
+        & .title {
+
+            & .text-preset-2 {
+                color: var(--color-grey-500);
+            }
+        }
+
+        & .mid {
+            color: var(--color-grey-500);
+        }
+    }
+
+    & .Patrick {
+        grid-area: Patrick;
+        background-color: var(--color-dark-blue);
+
+        & .mid {
+            color: var(--color-grey-200);
+        }
+
+        & .footer {
+            color: var(--color-grey-100);
+        }
+    }
+
+    & .Kira {
+        grid-area: Kira;
+        background-color: var(--color-white);
+        color: var(--color-grey-500);
+
+        & .title {
+
+            & .text-preset-4 {
+                color: var(--color-grey-400);
+            }
+        }
+
+        & .mid {
+            color: var(--color-grey-500);
+        }
+
+        & .footer {
+            color: var(--color-grey-400);
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .fiveCards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(4, auto);
+        grid-template-areas:
+            "Daniel            Daniel"
+            "Jonathan         Jeanette"
+            "Patrick           Patrick"
+            "Kira                Kira"
+        ;
+        width: 90%;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+}
+
+@media (max-width: 455px) {
+    .fiveCards {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: repeat(5, auto);
+        grid-template-areas:
+            "Daniel"
+            "Jonathan"
+            "Jeanette"
+            "Patrick"
+            "Kira"
+        ;
+        width: 90%;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+}
